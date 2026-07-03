@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+*{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+::selection{
+  color: rgb(211, 211, 133);
+}
